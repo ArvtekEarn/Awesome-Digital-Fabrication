@@ -94,6 +94,7 @@ WIP
 ### Laser Cutting 
 - [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
 - [DepthCraft](https://depthcraft3d.com/) - 16 free, zero-upload browser utilities for laser cutting, 3D printing, and CNC relief preparation.
+- [lightburn-convert](https://arvtekearn.github.io/lightburn-convert/) - Free browser-based converter from LightBurn .lbrn/.lbrn2 projects to SVG, DXF, PDF, PNG and JPG, with batch ZIP; runs client-side, open source (MIT).
 
 # Hardware
 
